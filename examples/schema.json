@@ -1,0 +1,1 @@
+{"fields":{"latency_ms":{"max":60000,"min":0,"type":"float"},"path":{"pattern":"^/","type":"str"},"service":{"choices":["api","auth","worker","billing","http"],"required":true,"type":"str"},"status":{"max":599,"min":100,"type":"int"}},"unknown":"allow"}
